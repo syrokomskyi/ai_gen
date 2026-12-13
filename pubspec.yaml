@@ -28,11 +28,11 @@ dependencies:
   image: ^4.1.7
   meta: ">=1.10.0 <2.0.0"
   thematic_images:
-    path: ../thematic-images
+    path: ../thematic_images
   thematic_names:
-    path: ../thematic-names
+    path: ../thematic_names
   uni_color_name:
-    path: ../uni-color-name
+    path: ../uni_color_name
 
 dev_dependencies:
   lints: ^3.0.0
