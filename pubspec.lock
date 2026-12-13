@@ -404,14 +404,14 @@ packages:
   thematic_images:
     dependency: "direct main"
     description:
-      path: "../thematic_images"
+      path: "../thematic-images"
       relative: true
     source: path
     version: "0.1.0"
   thematic_names:
     dependency: "direct main"
     description:
-      path: "../thematic_names"
+      path: "../thematic-names"
       relative: true
     source: path
     version: "0.4.1"
@@ -426,7 +426,7 @@ packages:
   uni_color_name:
     dependency: "direct main"
     description:
-      path: "../uni_color_name"
+      path: "../uni-color-name"
       relative: true
     source: path
     version: "0.4.1"
