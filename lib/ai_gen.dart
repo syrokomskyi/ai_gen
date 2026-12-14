@@ -2,7 +2,7 @@ library;
 
 import 'dart:math';
 
-import 'package:faker/faker.dart';
+import 'package:faker/faker.dart' hide Image;
 import 'package:id_gen/id_gen_helpers.dart';
 import 'package:image/image.dart';
 import 'package:thematic_images/thematic_images.dart';
