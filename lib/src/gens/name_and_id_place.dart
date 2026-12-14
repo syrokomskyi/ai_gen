@@ -9,7 +9,7 @@ typedef NameAndIdPlaceR = ({
 });
 
 class NameAndIdPlaceAiGen extends AiGen<NameAndIdPlaceR, AiGenOptions> {
-  const NameAndIdPlaceAiGen({super.fake})
+  const NameAndIdPlaceAiGen({super.fake = true})
       : super(
           fakeProvider: const NameAndIdPlaceFakeProvider(),
           realProvider: const NameAndIdPlaceRealProvider(),
@@ -44,5 +44,7 @@ class NameAndIdPlaceRealProvider extends RealProvider<NameAndIdPlaceR> {
   const NameAndIdPlaceRealProvider();
 
   @override
-  NameAndIdPlaceR get next => throw UnimplementedError();
+  NameAndIdPlaceR get next => throw UnimplementedError(
+        'The real name-and-id place provider is not implemented yet.',
+      );
 }

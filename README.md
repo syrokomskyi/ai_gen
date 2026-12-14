@@ -10,15 +10,34 @@ Feel free to use it in your projects.
 
 ## Usage
 
+The built-in generators currently use their implemented fake backends by default:
+
 ```dart
-TODO
+import 'package:ai_gen/ai_gen.dart';
+
+void main() {
+  const gen = NameAndIdPlaceAiGen();
+  final place = gen.next!;
+
+  print('Title: ${place.title}');
+  print('Human ID: ${place.planHid}');
+  print('Unique ID: ${place.planUid}');
+  print('Predominant colors: ${place.predominantColors.length}');
+  print('Description: ${place.description}');
+}
 ```
 
-Output:
+Example output (values are randomly generated):
 
 ```text
-TODO
+Title: Fondant Fantasia
+Human ID: fondant_fantasia
+Unique ID: p-09fb763c-e66f-492b-815d-8cd44f711533
+Predominant colors: 1
+Description: Lorem dolor sed viverra ipsum nunc aliquet. ...
 ```
+
+Passing `fake: false` selects the real-backend extension point. No built-in real AI backend is implemented yet, so that mode currently throws `UnimplementedError` rather than silently returning fake or empty data.
 
 ## Welcome
 
@@ -33,5 +52,4 @@ General questions are best asked on
 
 ## TODO
 
-- Feautures for this package into README.
-- More examples.
+- Document additional generator capabilities and add more examples.

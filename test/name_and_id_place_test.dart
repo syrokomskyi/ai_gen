@@ -6,6 +6,15 @@ import 'package:test/test.dart';
 
 void main() {
   group('AiGen', () {
+    test('NameAndIdPlaceAiGen generates data by default', () {
+      const gen = NameAndIdPlaceAiGen();
+
+      final place = gen.next;
+
+      expect(place, isNotNull);
+      expect(place!.title, isNotEmpty);
+    });
+
     test('NameAndIdPlaceFakeAiGen', () {
       const gen = NameAndIdPlaceAiGen(fake: true);
 
