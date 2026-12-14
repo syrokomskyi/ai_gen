@@ -22,8 +22,18 @@ abstract class FakeProvider<R extends Object> extends Provider<R> {
 
   Faker get faker => Faker();
 
-  Map<String, UniColor<int>> get colorMap =>
-      UniPalette(PalettesMaps.all).paletteToUniPaletteInt.map;
+  Map<String, UniColor<int>> get colorMap => {
+        for (final palette in <UniPalette<int>>[
+          commodore64Palette,
+          pantoneFashionDesignPalette,
+          pantoneGraphicDesignPalette,
+          pantoneProductDesignPalette,
+          ralPalette,
+          zeplinPalette,
+        ])
+          for (final c in palette.list)
+            if (c.name.isNotEmpty) c.name: c,
+      };
 
   Names get genNames => _genNames;
   static final _genNames = Names.bakeries();
