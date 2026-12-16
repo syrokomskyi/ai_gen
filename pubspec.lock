@@ -181,10 +181,10 @@ packages:
     dependency: "direct main"
     description:
       name: id_gen
-      sha256: "0e707d6dededc472865be8156702bc0faa5d2b6bbb7792eba9cd4385bfa1a134"
+      sha256: "6d23bccac1e2d38860309737ff0fa5dae0200f0bc2fc02c1c69fe29618bc2e83"
       url: "https://pub.dev"
     source: hosted
-    version: "1.1.0"
+    version: "1.1.1"
   image:
     dependency: "direct main"
     description:
@@ -445,7 +445,7 @@ packages:
       path: "../uni_color_name"
       relative: true
     source: path
-    version: "1.1.0"
+    version: "1.1.1"
   uni_color_palette:
     dependency: transitive
     description:
