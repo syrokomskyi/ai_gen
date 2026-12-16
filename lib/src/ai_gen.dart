@@ -1,22 +1,22 @@
 part of '../../ai_gen.dart';
 
 typedef AiGenBuilder<E extends AiGen, O extends AiGenOptions> = E Function(
-    O options);
+  O options,
+);
 
 /// Base class for own AI generator.
 abstract class AiGen<R extends Object, O extends AiGenOptions> {
+  // TODO(sign): fine The analysis thrown error for const-declaration.
+  //assert(fake && fakeProvider != null,
+  //    'The fake provider should be defined when `fake == true` options.'),
+  //assert(!fake && realProvider != null,
+  //    'The real provider should be defined when `fake == false` options.'),
   const AiGen({
-    AiGenOptions options = const AiGenOptions(),
+    this._options = const AiGenOptions(),
     this.fake = false,
     this.fakeProvider,
     this.realProvider,
-  }) :
-        // TODO(sign): fine The analysis thrown error for const-declaration.
-        //assert(fake && fakeProvider != null,
-        //    'The fake provider should be defined when `fake == true` options.'),
-        //assert(!fake && realProvider != null,
-        //    'The real provider should be defined when `fake == false` options.'),
-        _options = options;
+  });
 
   final AiGenOptions _options;
   O get options => _options as O;

@@ -181,10 +181,10 @@ packages:
     dependency: "direct main"
     description:
       name: id_gen
-      sha256: "00bbaef7585f6fe01631f91a49f537cb33a9c502c656a1c5f44b329a87a38727"
+      sha256: "0e707d6dededc472865be8156702bc0faa5d2b6bbb7792eba9cd4385bfa1a134"
       url: "https://pub.dev"
     source: hosted
-    version: "0.7.8"
+    version: "1.1.0"
   image:
     dependency: "direct main"
     description:
@@ -205,10 +205,10 @@ packages:
     dependency: transitive
     description:
       name: json_dart
-      sha256: aff02bc96175b6d7be6f9e6d015ec14a158fe774f205d3d7546d557e8c6c05a3
+      sha256: "3f8f2974bdb3d07c196b8d151e30bd25dc2df6168cd760b86d5a05355848c7ce"
       url: "https://pub.dev"
     source: hosted
-    version: "0.1.5"
+    version: "1.1.0"
   lints:
     dependency: "direct dev"
     description:
@@ -415,14 +415,14 @@ packages:
       path: "../thematic_images"
       relative: true
     source: path
-    version: "1.0.0"
+    version: "1.1.0"
   thematic_names:
     dependency: "direct main"
     description:
       path: "../thematic_names"
       relative: true
     source: path
-    version: "1.0.0"
+    version: "1.0.1"
   typed_data:
     dependency: transitive
     description:
@@ -435,25 +435,25 @@ packages:
     dependency: transitive
     description:
       name: uni_color_model
-      sha256: "7474432204061e70a29a8b6f68493c248aba77da0bedc06dc29ff7fb90a4fd6f"
+      sha256: "1e60e7823033df0e413cda4e4e87dc7e972e2205151c1b4e760e80b5ab71e884"
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.2"
+    version: "1.1.0"
   uni_color_name:
     dependency: "direct main"
     description:
       path: "../uni_color_name"
       relative: true
     source: path
-    version: "1.0.0"
+    version: "1.1.0"
   uni_color_palette:
     dependency: transitive
     description:
       name: uni_color_palette
-      sha256: "9ec38b2baa6330376dddcca119f7adef1379037d6553be7f7b213cb346923f79"
+      sha256: "31ab2579e974a0f170955a13d52cac6e26555fe28dd93ecd18c4e30fd6331ec2"
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.1"
+    version: "1.1.0"
   uuid:
     dependency: transitive
     description:
@@ -522,10 +522,10 @@ packages:
     dependency: transitive
     description:
       name: wfile
-      sha256: "864315e6dc10515ac8a06d8e2eea660f4be22e367ea2509d99e38be36ab4f31e"
+      sha256: f305d1b741d2359ca3acf1be99df532a9ae3d42edaf39eba9abc4b942b85b6c7
       url: "https://pub.dev"
     source: hosted
-    version: "0.5.5"
+    version: "1.1.0"
   xml:
     dependency: transitive
     description:
