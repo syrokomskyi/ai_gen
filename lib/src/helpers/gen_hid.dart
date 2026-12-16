@@ -4,8 +4,5 @@ import 'package:id_gen/id_gen.dart';
 String genHid(String s) => _genHid.get(s);
 
 final _genHid = HumanIdGen(
-  options: HumanIdGenOptions(
-    separator: '_',
-    lowerCase: true,
-  ),
+  options: HumanIdGenOptions(separator: '_', lowerCase: true),
 );
