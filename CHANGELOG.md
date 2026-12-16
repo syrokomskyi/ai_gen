@@ -7,7 +7,7 @@ All notable changes to this project are documented here. Entries are grouped by 
 ### Changed
 
 - Raised the minimum Dart SDK constraint to `>=3.14.0 <4.0.0` for the current runtime dependency line.
-- Updated runtime dependency constraints to the maximum resolvable line: `collection` `>=1.19.1 <3.0.0`, `faker` `^2.2.0`, `image` `^4.13.1`, `meta` `^1.19.0`.
+- Updated runtime dependency constraints to the maximum resolvable line: `collection` `^1.19.1`, `faker` `^2.2.0`, `image` `^4.13.1`, `meta` `^1.19.0`.
 - Updated fleet-internal dependency constraints to the new published line: `id_gen` `^1.1.0`.
 - Updated development dependency constraints: `test` `^1.34.0`.
 - Adopted private named initializing formals while preserving the public constructor API.
