@@ -415,14 +415,14 @@ packages:
       path: "../thematic_images"
       relative: true
     source: path
-    version: "0.1.3"
+    version: "1.0.0"
   thematic_names:
     dependency: "direct main"
     description:
       path: "../thematic_names"
       relative: true
     source: path
-    version: "0.4.3"
+    version: "1.0.0"
   typed_data:
     dependency: transitive
     description:
@@ -445,7 +445,7 @@ packages:
       path: "../uni_color_name"
       relative: true
     source: path
-    version: "0.7.0"
+    version: "1.0.0"
   uni_color_palette:
     dependency: transitive
     description:
