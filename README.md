@@ -4,9 +4,11 @@
 
 [![GitHub License](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/signmotion/ai_gen/master/LICENSE)
 
-Generates data by sending queries to artificial intelligence or using fake generators.
-The easy-to-use and well-tested library.
-Feel free to use it in your projects.
+Generates data by sending queries to artificial intelligence or using deterministic fake generators.
+
+## Portfolio status
+
+`ai_gen` is an internal experimental package (`publish_to: none`). It is not a controlled fleet publication, is not published as a standalone pub package, and its real AI backend integrations are still extension points rather than implemented backends. Use it inside fleet experiments only; do not interpret this repository as a stable public product commitment.
 
 ## Usage
 
@@ -43,9 +45,8 @@ Passing `fake: false` selects the real-backend extension point. No built-in real
 
 Requests and suggestions are warmly welcome.
 
-This package is open-source, stable and well-tested. Development happens on
-[GitHub](https://github.com/signmotion/ai_gen). Feel free to report issues
-or create a pull-request there.
+This source is open for inspection, but the package remains experimental and internal. Development happens on
+[GitHub](https://github.com/signmotion/ai_gen). Issues and pull requests are welcome with that scope in mind.
 
 General questions are best asked on
 [StackOverflow](https://stackoverflow.com/questions/tagged/ai_gen).
